@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+    <!-- Metaetiquetas SEO y Open Graph -->
+    <meta name="description" content="Descubre el turismo, la cultura y la gastronomía de Puno, la Capital Folclórica del Perú.">
+    <meta name="keywords" content="Puno, turismo, Lago Titicaca, Candelaria, gastronomía, diablada">
+    <meta name="author" content="Aymar">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Puno Turístico">
+    <meta property="og:description" content="Explora la magia del altiplano.">
+    <meta property="og:image" content="assets/img/titicaca.jpg">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <title>Puno Turístico - Itinerario</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .divh {
+      margin: 10px 10px;
+    }
+  </style>
+</head>
+<body">
+
+  <!-- Navbar fijo -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Puno Andino</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+          <li class="nav-item"><a class="nav-link" href="cultura.html">Cultura</a></li>
+          <li class="nav-item"><a class="nav-link" href="gastronomia.html">Gastronomía</a></li>
+          <li class="nav-item"><a class="nav-link" href="itinerario.html">Itinerario</a></li>
+        </ul>
+        <!-- Botón modo oscuro (luego lo activamos con JS) -->
+        <button id="modoOscuroBtn" class="btn btn-outline-light ms-3">🌙 Modo oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido principal (por ahora vacío) -->
+    <main class="container my-5">
+      <div class="divh">
+        <h1 class="text-center">Planifica tu viaje a Puno</h1>
+      </div>
+
+      <p class="text-primary">Completa el formulario y obtén un presupuesto personalizado</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+            <form id="itinerarioForm" class="card p-4 shadow">
+                <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="mb-3">
+                <label for="dias" class="form-label">Número de días</label>
+                <input type="number" class="form-control" id="dias" min="1" max="30" required>
+                </div>
+                <div class="mb-3">
+                <label for="personas" class="form-label">Número de personas</label>
+                <input type="number" class="form-control" id="personas" min="1" max="20" required>
+                </div>
+                <div class="mb-3">
+                <label for="presupuesto" class="form-label">Presupuesto por día por persona (S/.)</label>
+                <input type="number" class="form-control" id="presupuesto" value="150" step="10" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Calcular y generar itinerario</button>
+            </form>
+            
+            <div id="resultadoItinerario" class="mt-4"></div>
+            </div>
+        </div>
+    </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 - Proyecto Puno | Turismo sostenible</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/itinerario.js"></script>
+</body>
+</html>

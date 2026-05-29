@@ -1,0 +1,151 @@
+{
+  "destinos": [
+    {
+        "id": 1,
+        "nombre": "Islas Flotantes de los Uros",
+        "categoria": "Lago Titicaca",
+        "descripcion": "Las Islas Flotantes de los Uros son un conjunto de superficies artificiales habitadas construidas enteramente con totora, una planta acuática nativa del Lago Titicaca en Puno, Perú. Los pobladores urus tejen las densas raíces de esta planta para crear bloques flotantes que luego anclan al fondo del lago, edificando sobre ellos sus casas, escuelas e iglesias con el mismo material vegetal. Esta ancestral técnica de ingeniería comunitaria exige un mantenimiento constante, donde los residentes añaden nuevas capas de totora de forma regular para evitar la desintegración de la isla, preservando así una de las culturas vivas más singulares y visitadas de los Andes americanos.",
+        "imagen": "assets/img/uros.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Sillustani",
+        "categoria": "Arqueología",
+        "descripcion": "Sillustani es un cementerio ancestral preinca e inca ubicado en una península de la laguna Umayo, a 34 kilómetros al noroeste de la ciudad de Puno. Es famoso por sus chullpas, unas gigantescas torres funerarias de piedra en forma de cono invertido donde la nobleza del pueblo Colla colocaba a sus muertos momificados junto a valiosas ofrendas. Destaca por su arquitectura de ingeniería perfecta, con bloques simétricos tallados de manera tan precisa que encajan sin necesidad de argamasa, todo en medio de un paisaje andino imponente y sagrado.",
+        "imagen": "assets/img/sillustani.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Isala de taquile",
+      "categoria": "Islas",
+      "descripcion": "La isla de Taquile, en el lago Titicaca, pertenece al distrito de Amantaní, Puno, Perú. La isla está situada a 45 km de Puno la capital regional. Cuenta con una población de unos 2200 habitantes. La villa principal se encuentra a 3.950 m s. n. m. y el punto más alto de la isla llega a los 4.050 m s. n. m.",
+      "imagen": "assets/img/islaTaquile.webp"
+    },
+    {
+      "id": 4,
+      "nombre": "Isla de Amantani",
+      "categoria": "Islas",
+      "descripcion": "Es una isla de forma casi circular con un diámetro promedio de 3.4 km. Alcanza una superficie de 9,28 km², siendo la mayor isla de la parte peruana del lago (y la segunda en relación con todo él, pues la más grande es la Isla del Sol, con un área de 14.5 km²). Su altura máxima, en la cima del monte Llacastiti es de 4150 m s.n.m., es decir 340 m sobre el nivel del lago (3810 m s. n. m.).",
+      "imagen": "assets/img/amantani.jpg"
+    },
+    {
+      "id": 5,
+      "categoria": "Arqueología",
+      "descripcion": "El Portal de Aramu Muru, también conocido como Hayu Marca o la Puerta de los Dioses, es una enigmática formación rocosa de 7 metros de alto y 7 metros de ancho con una puerta tallada. Está situada a orillas del Lago Titicaca, en la provincia de El Collao, Puno",
+      "imagen": "assets/img/portal.webp"
+    },
+    {
+      "id": 6,
+      "categoria": "Arqueología",
+      "descripcion": "El trazo original de la plaza principal de Puno es posterior a la venida del Virrey Conde de Lemos y desde entonces tuvo varias modificaciones. En 1901 se construyo la plaza que actualmente se puede apreciar, inicialmente con una pileta la parte central (similar a la de Arequipa). En 1925, que fue cambiada por el monumento del Coronel Francisco Bolognesi, héroe de la guerra con Chile.",
+      "imagen": "assets/img/plaza.jpg"
+    },
+    {
+      "id": 7,
+      "categoria": "Monumento",
+      "descripcion": "Llamado también Kuntur Wasi deriva de la palabra quechua que significa Casa del Cóndor, está situado al sudeste de la ciudad a una altitud de 3990 msnm; se construyó en homenaje al cóndor andino (ave tutelar de los Andes) y se inauguró el año 2003.",
+      "imagen": "assets/img/condor.webp"
+    
+    },
+    {
+      "id": 8,
+      "categoria": "Monumento",
+      "descripcion": "El Mirador Puma Uta, ubicado en el sur de Perú, en la región de Puno, ofrece vistas espectaculares que conecta a los visitantes con la rica historia y cultura de los antiguos pueblos andinos. Su nombre evoca al puma, un animal sagrado en las tradiciones locales, lo convierte en un destino emblemático para quienes buscan una experiencia auténtica. Desde aquí, se admira la belleza del Lago Titicaca, la ciudad de Puno y las montañas. Alejado del bullicio turístico, este mirador es ideal para quienes desean una conexión profunda con la naturaleza y las leyendas del altiplano.",
+      "imagen": "assets/img/puma.jpg"
+    },
+    {
+      "id": 9,
+      "categoria":"Monumento",
+      "descripcion": "Monumento histórico construido por los puneños bajo la dirección del General Alejandro Deustua, en honor a la memoria de los peruanos que lucharon en las batallas de Junín y Ayacucho. Está ubicado en la cuadra 2 del Jr. Independencia, a seis cuadras de la Plaza de Armas.",
+      "imagen": "assets/img/acr.jpg"
+    }
+  ],
+  "festividades": [
+    {
+        "id": 1,
+        "titulo": "Virgen de la Candelaria",
+        "descripcion": "La Fiesta de la Virgen de la Candelaria, celebrada cada febrero en Puno, es la manifestación cultural y religiosa más grande del Perú y Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO. Esta festividad fusiona la devoción católica a la patrona de la ciudad con los rituales ancestrales de la cosmovisión andina hacia la Pachamama (Madre Tierra). Durante más de una semana, las calles puneñas se inundan de música, fe y color mediante masivos concursos y desfiles de danzas autóctonas y de trajes de luces, como la Diablada y la Morenada, que congregan a decenas de miles de bailarines y músicos en una muestra inigualable de identidad folclórica.",
+        "fecha": "Febrero",
+        "imagen": "assets/img/candelaria.jpg"
+    },
+    {
+        "id": 2,
+        "titulo": "Feria de las Alasitas",
+        "descripcion": "Celebración artesanal de profunda raíz aimara. Los asistentes compran e intercambian objetos en miniatura (casas, autos, títulos) como un ritual para que se conviertan en realidad gracias al dios de la abundancia, el Ekeko.",
+        "fecha": "Mayo",
+        "imagen": "assets/img/alasitas.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Carnavales en Puno",
+      "descripcion": "Los Carnavales de Puno son una vibrante y alegre celebración que se extiende por todo el altiplano peruano entre los meses de febrero y marzo, marcando la época de la cosecha y el florecimiento de los campos. Esta festividad destaca por el tradicional pasacalle de las pandillas puneñas, una danza elegante y romántica acompañada por estudiantinas de mandolinas y guitarras, que contrasta con los enérgicos concursos de danzas guerreras, agrícolas y carnavalescas de las comunidades rurales. Entre el juego con agua, espuma y serpentinas, la población rinde homenaje a la Pachamama (Madre Tierra) mediante rituales de agradecimiento, consolidando a esta fiesta como uno de los encuentros de identidad, música y folklore más coloridos del sur del Perú.",
+      "fecha": "Febrero-Marzo",
+      "imagen": "assets/img/carnavales.webp"
+    },
+    {
+      "id": 4,
+      "titulo": "Semana Santa",
+      "descripcion": "La Semana Santa es la conmemoración cristiana anual que recuerda la pasión, muerte y resurrección de Jesucristo, considerada la festividad más importante de esta religión. Se celebra cada año entre los meses de marzo y abril, comenzando el Domingo de Ramos y culminando el Domingo de Resurrección. Durante este periodo, especialmente en el Triduo Pascual (jueves, viernes y sábado), los fieles participan en ritos litúrgicos, procesiones callejeras, penitencias y momentos de reflexión que reviven los últimos días de Jesús en la Tierra.",
+      "fecha": "Marzo",
+      "imagen": "assets/img/semanas.jpg"
+    },
+    {
+      "id": 5,
+      "titulo": "Festividad de tinajani",
+      "descripcion": "Este evento se llevará a cabo en el majestuoso Cañón de Tinajani, ubicado en el distrito de Ayaviri, provincia de Melgar, región de Puno. Durante dos días, disfrutarás de concursos de danzas autóctonas de la región de Puno y del sur del país, así como de delegaciones internacionales de latinoamérica.",
+      "fecha": "Julio",
+      "imagen": "assets/img/tinajani.jpg"
+    }
+  ],
+  "gastronomia": [
+    {
+        "id": 1,
+        "nombre": "Cuy chactado",
+        "ingredientes": ["cuy", "aceite", "papas", "salsa de maní"],
+        "preparacion": "Freído y prensado en piedra...",
+        "imagen": "assets/img/cuy.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Trucha frita",
+        "ingredientes": ["Trucha", "aceite", "ajo", "arina", "sal", "papas", "ensalada", "arros"],
+        "preparacion": "Para preparar la Trucha Frita, primero debes limpiar y secar bien los filetes, para luego marinarlos durante diez minutos con sal, pimienta, comino, ajo molido y un toque de jugo de limón. Después, pasa el pescado por harina de trigo cubriendo ambos lados de forma homogénea y fríelo en una sartén con abundante aceite bien caliente, cocinando primero el lado de la carne y luego el de la piel hasta que quede dorado y perfectamente crocante. Finalmente, retira el exceso de grasa y sírvelo de inmediato acompañado de sus guarniciones tradicionales como papas nativas, choclo y ensalada criolla.",
+        "imagen": "assets/img/trucha.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Chairo Puneño",
+      "ingredientes": ["zanahoria", "apio", "ajo", "cebolla", "sal", "oregano", "papas", "cordero", "tunta", "habas"],
+      "preparacion": "Para preparar un auténtico Chairo Puneño, comience remojando el chuño negro desde la noche anterior, lávelo frotándolo varias veces para quitar el amargor y macháquelo en trozos pequeños. En una olla grande, hierva durante 40 minutos costillar de cordero y chalona (carne seca) en agua para crear un caldo base sustancioso; luego, incorpore trigo morón, maíz mote cocido, zanahoria y zapallo picados. Aparte, dore un aderezo de cebolla, ajo y ají panca molido para verterlo a la sopa junto con las papas en bastones, las habas, las arvejas y el chuño preparado. Finalmente, cocine a fuego lento por 15 minutos hasta que todo esté tierno y espese, rectifique la sal y añada un toque aromático de huacatay, hierbabuena y orégano seco justo antes de servir bien caliente.",
+      "imagen":"assets/img/chairo.png"
+    },
+    {
+      "id": 4,
+      "nombre": "pesque de quinua",
+      "ingredientes": ["quinua", "agua", "sal", "matequilla", "leche fresca"],
+      "preparacion": "Para preparar el tradicional Pesque de Quinua, comience lavando la quinua varias veces frotándola entre las manos bajo el chorro de agua para eliminar la saponina amarga, y luego póngala a hervir en una olla con agua (el doble del volumen de la quinua) sin sal hasta que reviente y los granos estén bien cocidos y suaves. Una vez cocida, reduzca el fuego al mínimo y empiece a batir enérgicamente la quinua con una cuchara de palo mientras añade progresivamente un chorro de leche evaporada, una cucharada generosa de mantequilla o manteca, y abundante queso andino rallado o desmenuzado. Continúe batiendo de forma constante por unos minutos hasta que los ingredientes se integren por completo y el queso se derrita, logrando una textura puré compacta, cremosa y homogénea que se sirve tradicionalmente caliente, sola o acompañada de un filete de trucha frita o un huevo frito.",
+      "imagen": "assets/img/pesque.png"
+    },
+    {
+      "id": 5,
+      "nombre": "Chupe de quinua",
+      "ingredientes": ["cebolla", "matequilla", "ajos", "perejil", "carne", "quinua", "zanahoria", "oregano"],
+      "preparacion":  "Para preparar un nutritivo Chupe de Quinua, comience remojando una taza de quinua desde la noche anterior para luego lavarla frotándola repetidamente bajo el chorro de agua hasta que esta salga transparente, eliminando así su amargor natural. En una olla con aceite caliente, dore una cebolla finamente picada junto con ajo molido, ají panca y pasta de tomate hasta formar un aderezo fragante. Inmediatamente después, vierta dos litros de agua o caldo, incorpore la quinua escurrida, rodajas de choclo, cubos de zapallo, papas amarillas y unas ramas de huacatay, dejando cocinar a fuego medio durante 20 minutos. Pasado ese tiempo, agregue habas peladas y arvejas verdes cocinando por 5 minutos más, retire las ramas de huacatay y vierta una taza de leche evaporada. Finalmente, rompa de tres a cuatro huevos directamente en la sopa para que se escalfen, añada abundante queso fresco en cubos junto con un toque de orégano seco y, tras un par de minutos a fuego mínimo para que el queso se suavice, sirva el chupe inmediatamente bien caliente",
+      "imagen": "assets/img/chupe.png"
+    },
+    {
+      "id": 6,
+      "nombre": "Sancochado puneño",
+      "ingredientes": ["pollo o gallina", "papas", "zanahoria", "cebolla", "arvejas", "aji panca amarillo"],
+      "preparacion": "El sancochado puneño, también conocido como Sajjta, es un platillo hecho con gallina o pollo, papas, zanahoria, cebolla y arvejas, todo mezclado con ají panca amarillo junto con queso, maní y galletas huacatay. Una comida ideal para recuperar energías.",
+      "imagen": "assets/img/sancochado.png"
+    },
+    {
+      "id": 7,
+      "nombre": "Cancacho",
+      "ingredientes": ["cordero", "vinagre", "limon", "ajo", "comino", "papa", "chuño blanco"],
+      "preparacion": "Para preparar el emblemático Kankacho Ayavireño (plato puneño tradicional cuyo nombre se escribe correctamente con «k» o «c»), comience macerando desde la noche anterior grandes trozos de costillar de cordero tierno en una mezcla de ají panca molido, abundante ajo, cerveza negra, comino, pimienta, sal y un toque de jugo de limón. Al día siguiente, acomode la carne bien impregnada en una asadera, espolvoree orégano seco por encima y vierta un poco del líquido del marinado. Finalmente, lleve la fuente a un horno bien caliente (tradicionalmente de barro o ladrillo) y asado a fuego medio-alto durante aproximadamente dos horas, volteando la carne a la mitad del tiempo hasta que quede dorada, crocante por fuera y sumamente jugosa por dentro; sírvalo inmediatamente acompañado de papas nativas horneadas o sancochadas y un ají aromático de la región.",
+      "imagen": "assets/img/cancacho.png"
+    }
+  ]
+}

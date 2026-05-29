@@ -1,0 +1,130 @@
+/* Variables de color para modo claro y oscuro */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+}
+
+[data-theme="dark"] {
+  --bg-color: #1a1a2e;
+  --text-color: #f0f0f0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Fuentes */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+/* === Media Queries (Mobile First) === */
+
+/* Estilos base para móviles (ya definidos, esto es un ejemplo de ajustes) */
+.galeria-grid {
+  grid-template-columns: 1fr; /* 1 columna por defecto en móvil */
+  gap: 1rem;
+}
+
+/* Tablets: 768px en adelante */
+@media (min-width: 768px) {
+  .galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  
+  body {
+    font-size: 16px;
+  }
+  
+  .carousel-caption h5 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Escritorio pequeño: 992px en adelante */
+@media (min-width: 992px) {
+  .galeria-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .container {
+    max-width: 960px;
+  }
+}
+
+/* Escritorio grande: 1200px en adelante */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+  }
+}
+
+/* Ajustes para móviles muy pequeños (menos de 576px) */
+@media (max-width: 575.98px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+  
+  .btn {
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+  }
+}
+
+
+/* Establecer altura fija para todas las imágenes del carrusel */
+.carousel-item img {
+  height: 500px;         /* Altura fija para pantallas grandes */
+  width: 100%;           /* Ancho completo */
+  object-fit: cover;     /* Recorta la imagen para llenar el contenedor sin deformar */
+}
+
+/* Para tabletas (ancho entre 768px y 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .carousel-item img {
+    height: 400px;
+  }
+}
+
+/* Para móviles (ancho menor a 768px) */
+@media (max-width: 767px) {
+  .carousel-item img {
+    height: 250px;
+  }
+}
